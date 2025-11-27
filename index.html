@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+
+    <!-- PLAYER NAME POPUP -->
+    <div class="name-popup" id="name-popup">
+        <div class="name-card">
+            <h2>Enter Player Names</h2>
+            <input type="text" id="p1-name" placeholder="Player 1 Name"autofocus>
+            <input type="text" id="p2-name" placeholder="Player 2 Name">
+            <button id="save-names">Start Game</button>
+        </div>
+    </div>
+
+    <!-- SOUND -->
+    <audio id="bg-music" src="lofi-chill-melancholic-259764.mp3" loop></audio>
+    <audio id="click-sound" src="mixkit-handgun-click-1660.mp3"></audio>
+    <audio id="win-sound" src="mixkit-instant-win-2021.wav"></audio>
+    <audio id="draw-sound" src="mixkit-arcade-retro-game-over-213.wav"></audio>
+    <audio id="reset-sound" src="mixkit-sci-fi-warp-slide-3113.wav"></audio>
+
+    <!-- WIN / DRAW POPUP -->
+    <div class="msg-container hide">
+        <div class="msg-card">
+            <p id="msg">Winner!!</p>
+            <button id="new-btn">New Game</button>
+        </div>
+    </div>
+
+    <main>
+        <h1>Tic-Tac-Toe</h1>
+        <p id="turn-indicator">Enter names to start the game</p>
+
+        <!-- SCOREBOARD -->
+        <div class="scoreboard">
+            <h3>Scoreboard</h3>
+            <p id="sb-p1">Player 1: <span id="score-p1">0</span></p>
+            <p id="sb-p2">Player 2: <span id="score-p2">0</span></p>
+            <p>Draws: <span id="score-draw">0</span></p>
+        </div>
+
+        <!-- Toss Section -->
+        <div class="toss-container">
+            <button id="toss-btn">🎲 Toss</button>
+            <p id="toss-result">Click Toss to decide who goes first</p>
+
+            <div class="marker-choose">
+                <span>Toss winner choose marker:</span>
+                <div class="marker-buttons">
+                    <button id="choose-x" class="marker-btn">Play as X</button>
+                    <button id="choose-o" class="marker-btn">Play as O</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- GAME BOARD -->
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+
+        <button id="reset-btn">Reset Game</button>
+    </main>
+
+    <script src="logic.js"></script>
+</body>
+</html>
